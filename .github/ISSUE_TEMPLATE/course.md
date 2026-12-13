@@ -38,6 +38,5 @@ labels: ["course"]
 - [ ] Recordings published (link: )
 - [ ] Materials published on the website (link: )
 - [ ] Feedback and lessons learned noted below
-- [ ] Registration data deleted (30 days after the course)
 
 ## Notes & lessons learned
