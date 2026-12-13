@@ -34,6 +34,5 @@ labels: ["workshop"]
 - [ ] Recording published (link: )
 - [ ] Slides / materials published on the website (link: )
 - [ ] Feedback and lessons learned noted below
-- [ ] Registration data deleted (30 days after the event)
 
 ## Notes & lessons learned
